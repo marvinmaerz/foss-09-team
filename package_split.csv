@@ -1,101 +1,101 @@
-package                                                                                       , base_findings, assignment
-pkg:maven/org.springframework.boot/spring-boot-http-converter@4.1.1                           , 20432        , LF
-pkg:maven/org.eclipse.jetty/jetty-xml@12.0.32                                                 , 19366        , LF
-pkg:maven/com.google.j2objc/j2objc-annotations@3.0.0                                          , 11230        , LF
-pkg:maven/io.opentelemetry/opentelemetry-sdk-extension-autoconfigure@1.66.0                   , 3789         , LF
-pkg:npm/jest-message-util@29.7.0                                                              , 3629         , LF
-pkg:npm/psl@1.15.0                                                                            , 651          , LF
-pkg:maven/org.apache.commons/commons-lang3@3.16.0?repository_url=https://plugins.gradle.org/m2, 588          , LF
-pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@4.0.5                                         , 467          , LF
-pkg:npm/@sentry/core@11.4.0                                                                   , 419          , LF
-pkg:npm/nan@2.23.1                                                                            , 264          , LF
-pkg:maven/org.unbescape/unbescape@1.1.6.RELEASE                                               , 155          , LF
-pkg:maven/com.googlecode.javaewah/JavaEWAH@1.2.3                                              , 122          , LF
-pkg:npm/@emotion/styled@11.14.1                                                               , 115          , LF
-pkg:npm/istanbul-lib-report@3.0.1                                                             , 109          , LF
-pkg:npm/@jridgewell/gen-mapping@0.3.13                                                        , 95           , LF
-pkg:npm/@typescript-eslint/utils@8.57.0                                                       , 87           , LF
-pkg:npm/@radix-ui/react-use-is-hydrated@0.1.3                                                 , 79           , LF
-pkg:maven/io.swagger.core.v3/swagger-core-jakarta@2.2.25                                      , 70           , LF
-pkg:maven/io.swagger.core.v3/swagger-models-jakarta@2.2.25                                    , 70           , LF
-pkg:npm/@protobufjs/float@1.0.2                                                               , 67           , LF
-pkg:npm/jsdoc@4.0.5                                                                           , 59           , LF
-pkg:npm/agent-base@7.1.0                                                                      , 51           , LF
-pkg:npm/lodash.restparam@3.6.1                                                                , 47           , LF
-pkg:npm/@eslint/core@0.16.0                                                                   , 45           , LF
-pkg:maven/javax.annotation/javax.annotation-api@1.3.2                                         , 42           , LF
-pkg:maven/redis.clients/jedis@5.2.0                                                           , 13           , LF
-pkg:npm/make-iterator@1.0.1                                                                   , 13           , LF
-pkg:npm/domutils@3.2.2                                                                        , 12           , LF
-pkg:npm/is-plain-object@2.0.4                                                                 , 11           , LF
-pkg:npm/is-glob@4.0.3                                                                         , 10           , LF
-pkg:npm/object.map@1.0.1                                                                      , 9            , LF
-pkg:npm/deep-eql@4.1.4                                                                        , 7            , LF
-pkg:npm/forwarded@0.2.0                                                                       , 7            , LF
-pkg:npm/base@0.11.2                                                                           , 6            , LF
-pkg:npm/default-compare@1.0.0                                                                 , 6            , LF
-pkg:npm/os-tmpdir@1.0.2                                                                       , 6            , LF
-pkg:npm/strip-literal@2.1.1                                                                   , 6            , LF
-pkg:maven/com.googlecode.objectify/objectify@6.0.9                                            , 5            , LF
-pkg:maven/com.samskivert/jmustache@1.16?repository_url=https://plugins.gradle.org/m2          , 5            , LF
-pkg:npm/clone-stats@1.0.0                                                                     , 5            , LF
-pkg:npm/isarray@2.0.5                                                                         , 5            , LF
-pkg:npm/mlly@1.6.1                                                                            , 5            , LF
-pkg:npm/spdx-license-ids@3.0.13                                                               , 5            , LF
-pkg:npm/supports-color@5.5.0                                                                  , 5            , LF
-pkg:npm/estree-walker@2.0.2                                                                   , 4            , LF
-pkg:npm/https-proxy-agent@5.0.1                                                               , 4            , LF
-pkg:npm/is-typed-array@1.1.12                                                                 , 4            , LF
-pkg:npm/spdx-exceptions@2.3.0                                                                 , 3            , LF
-pkg:maven/org.springframework.boot/spring-boot-data-jpa@4.1.1                                 , 20432        , MM
-pkg:maven/org.eclipse.jetty.ee10.websocket/jetty-ee10-websocket-servlet@12.0.32               , 19366        , MM
-pkg:npm/react-is@19.2.8                                                                       , 4787         , MM
-pkg:maven/com.google.errorprone/error_prone_annotations@2.41.0                                , 4150         , MM
-pkg:maven/io.opentelemetry/opentelemetry-context@1.66.0                                       , 3789         , MM
-pkg:npm/jest-cli@29.7.0                                                                       , 3629         , MM
-pkg:npm/confusing-browser-globals@1.0.11                                                      , 1952         , MM
-pkg:npm/marked@18.0.14                                                                        , 688          , MM
-pkg:npm/@exodus/bytes@1.15.0                                                                  , 678          , MM
-pkg:npm/@sentry/bundler-plugins@11.4.0                                                        , 419          , MM
-pkg:npm/minipass@7.1.3                                                                        , 348          , MM
-pkg:npm/eslint-visitor-keys@5.0.1                                                             , 295          , MM
-pkg:npm/@babel/helpers@7.23.2                                                                 , 253          , MM
-pkg:npm/@babel/preset-env@7.23.2                                                              , 253          , MM
-pkg:npm/v8-to-istanbul@9.3.0                                                                  , 170          , MM
-pkg:npm/graceful-fs@4.2.11                                                                    , 169          , MM
-pkg:npm/@react-dnd/invariant@4.0.2                                                            , 107          , MM
-pkg:npm/@react-dnd/shallowequal@4.0.2                                                         , 107          , MM
-pkg:npm/@jridgewell/source-map@0.3.11                                                         , 95           , MM
-pkg:npm/@typescript-eslint/eslint-plugin@8.57.0                                               , 87           , MM
-pkg:npm/@radix-ui/react-use-callback-ref@1.1.4                                                , 79           , MM
-pkg:npm/protobufjs-cli@1.1.1                                                                  , 71           , MM
-pkg:npm/@protobufjs/pool@1.1.0                                                                , 67           , MM
-pkg:npm/@cacheable/utils@2.5.0                                                                , 62           , MM
-pkg:npm/eventid@2.0.1                                                                         , 17           , MM
-pkg:npm/lodash@4.17.23                                                                        , 17           , MM
-pkg:npm/yargs@7.1.2                                                                           , 11           , MM
-pkg:npm/detect-file@1.0.0                                                                     , 8            , MM
-pkg:npm/is-windows@1.0.2                                                                      , 8            , MM
-pkg:npm/@asamuzakjp/css-color@4.1.2                                                           , 6            , MM
-pkg:npm/cli-cursor@2.1.0                                                                      , 6            , MM
-pkg:npm/escape-string-regexp@1.0.5                                                            , 6            , MM
-pkg:npm/is-fullwidth-code-point@2.0.0                                                         , 6            , MM
-pkg:npm/locate-path@5.0.0                                                                     , 6            , MM
-pkg:npm/run-async@2.4.1                                                                       , 6            , MM
-pkg:npm/xmlbuilder@10.1.1                                                                     , 5            , MM
-pkg:npm/get-stream@6.0.1                                                                      , 4            , MM
-pkg:npm/is-symbol@1.0.4                                                                       , 4            , MM
-pkg:npm/magic-string@0.30.21                                                                  , 4            , MM
-pkg:npm/metaviewport-parser@0.3.0                                                             , 4            , MM
-pkg:npm/pkg-dir@7.0.0                                                                         , 4            , MM
-pkg:npm/postcss@8.4.35                                                                        , 4            , MM
-pkg:npm/regexp.prototype.flags@1.5.4                                                          , 4            , MM
-pkg:npm/tinyspy@2.2.1                                                                         , 4            , MM
-pkg:npm/wrappy@1.0.2                                                                          , 4            , MM
-pkg:npm/camelize@1.0.1                                                                        , 3            , MM
-pkg:npm/console-control-strings@1.1.0                                                         , 3            , MM
-pkg:npm/d3-dsv@3.0.1                                                                          , 3            , MM
-pkg:npm/esquery@1.7.0                                                                         , 3            , MM
-pkg:maven/net.thauvin.erik.urlencoder/urlencoder-lib@1.6.0                                    , nan          , NONE
-pkg:maven/org.apache.commons/commons-collections4@4.5.0                                       , nan          , NONE
-pkg:maven/org.slf4j/slf4j-simple@2.0.18                                                       , nan          , NONE
+package,base_findings,assignment,curated
+pkg:maven/org.springframework.boot/spring-boot-http-converter@4.1.1,20432,LF,
+pkg:maven/org.eclipse.jetty/jetty-xml@12.0.32,19366,LF,
+pkg:maven/com.google.j2objc/j2objc-annotations@3.0.0,11230,LF,
+pkg:maven/io.opentelemetry/opentelemetry-sdk-extension-autoconfigure@1.66.0,3789,LF,
+pkg:npm/jest-message-util@29.7.0,3629,LF,
+pkg:npm/psl@1.15.0,651,LF,
+pkg:maven/org.apache.commons/commons-lang3@3.16.0?repository_url=https://plugins.gradle.org/m2,588,LF,
+pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@4.0.5,467,LF,
+pkg:npm/@sentry/core@11.4.0,419,LF,
+pkg:npm/nan@2.23.1,264,LF,
+pkg:maven/org.unbescape/unbescape@1.1.6.RELEASE,155,LF,
+pkg:maven/com.googlecode.javaewah/JavaEWAH@1.2.3,122,LF,
+pkg:npm/@emotion/styled@11.14.1,115,LF,
+pkg:npm/istanbul-lib-report@3.0.1,109,LF,
+pkg:npm/@jridgewell/gen-mapping@0.3.13,95,LF,
+pkg:npm/@typescript-eslint/utils@8.57.0,87,LF,
+pkg:npm/@radix-ui/react-use-is-hydrated@0.1.3,79,LF,
+pkg:maven/io.swagger.core.v3/swagger-core-jakarta@2.2.25,70,LF,
+pkg:maven/io.swagger.core.v3/swagger-models-jakarta@2.2.25,70,LF,
+pkg:npm/@protobufjs/float@1.0.2,67,LF,
+pkg:npm/jsdoc@4.0.5,59,LF,
+pkg:npm/agent-base@7.1.0,51,LF,
+pkg:npm/lodash.restparam@3.6.1,47,LF,
+pkg:npm/@eslint/core@0.16.0,45,LF,
+pkg:maven/javax.annotation/javax.annotation-api@1.3.2,42,LF,
+pkg:maven/redis.clients/jedis@5.2.0,13,LF,
+pkg:npm/make-iterator@1.0.1,13,LF,
+pkg:npm/domutils@3.2.2,12,LF,
+pkg:npm/is-plain-object@2.0.4,11,LF,
+pkg:npm/is-glob@4.0.3,10,LF,
+pkg:npm/object.map@1.0.1,9,LF,
+pkg:npm/deep-eql@4.1.4,7,LF,
+pkg:npm/forwarded@0.2.0,7,LF,
+pkg:npm/base@0.11.2,6,LF,
+pkg:npm/default-compare@1.0.0,6,LF,
+pkg:npm/os-tmpdir@1.0.2,6,LF,
+pkg:npm/strip-literal@2.1.1,6,LF,
+pkg:maven/com.googlecode.objectify/objectify@6.0.9,5,LF,
+pkg:maven/com.samskivert/jmustache@1.16?repository_url=https://plugins.gradle.org/m2,5,LF,
+pkg:npm/clone-stats@1.0.0,5,LF,
+pkg:npm/isarray@2.0.5,5,LF,
+pkg:npm/mlly@1.6.1,5,LF,
+pkg:npm/spdx-license-ids@3.0.13,5,LF,
+pkg:npm/supports-color@5.5.0,5,LF,
+pkg:npm/estree-walker@2.0.2,4,LF,
+pkg:npm/https-proxy-agent@5.0.1,4,LF,
+pkg:npm/is-typed-array@1.1.12,4,LF,
+pkg:npm/spdx-exceptions@2.3.0,3,LF,
+pkg:maven/org.springframework.boot/spring-boot-data-jpa@4.1.1,20432,MM,
+pkg:maven/org.eclipse.jetty.ee10.websocket/jetty-ee10-websocket-servlet@12.0.32,19366,MM,
+pkg:npm/react-is@19.2.8,4787,MM,
+pkg:maven/com.google.errorprone/error_prone_annotations@2.41.0,4150,MM,
+pkg:maven/io.opentelemetry/opentelemetry-context@1.66.0,3789,MM,Y
+pkg:npm/jest-cli@29.7.0,3629,MM,Y
+pkg:npm/confusing-browser-globals@1.0.11,1952,MM,
+pkg:npm/marked@18.0.14,688,MM,
+pkg:npm/@exodus/bytes@1.15.0,678,MM,Y
+pkg:npm/@sentry/bundler-plugins@11.4.0,419,MM,
+pkg:npm/minipass@7.1.3,348,MM,
+pkg:npm/eslint-visitor-keys@5.0.1,295,MM,
+pkg:npm/@babel/helpers@7.23.2,253,MM,
+pkg:npm/@babel/preset-env@7.23.2,253,MM,
+pkg:npm/v8-to-istanbul@9.3.0,170,MM,
+pkg:npm/graceful-fs@4.2.11,169,MM,
+pkg:npm/@react-dnd/invariant@4.0.2,107,MM,
+pkg:npm/@react-dnd/shallowequal@4.0.2,107,MM,
+pkg:npm/@jridgewell/source-map@0.3.11,95,MM,
+pkg:npm/@typescript-eslint/eslint-plugin@8.57.0,87,MM,
+pkg:npm/@radix-ui/react-use-callback-ref@1.1.4,79,MM,
+pkg:npm/protobufjs-cli@1.1.1,71,MM,
+pkg:npm/@protobufjs/pool@1.1.0,67,MM,
+pkg:npm/@cacheable/utils@2.5.0,62,MM,
+pkg:npm/eventid@2.0.1,17,MM,
+pkg:npm/lodash@4.17.23,17,MM,
+pkg:npm/yargs@7.1.2,11,MM,
+pkg:npm/detect-file@1.0.0,8,MM,
+pkg:npm/is-windows@1.0.2,8,MM,
+pkg:npm/@asamuzakjp/css-color@4.1.2,6,MM,
+pkg:npm/cli-cursor@2.1.0,6,MM,
+pkg:npm/escape-string-regexp@1.0.5,6,MM,
+pkg:npm/is-fullwidth-code-point@2.0.0,6,MM,
+pkg:npm/locate-path@5.0.0,6,MM,
+pkg:npm/run-async@2.4.1,6,MM,
+pkg:npm/xmlbuilder@10.1.1,5,MM,
+pkg:npm/get-stream@6.0.1,4,MM,
+pkg:npm/is-symbol@1.0.4,4,MM,
+pkg:npm/magic-string@0.30.21,4,MM,
+pkg:npm/metaviewport-parser@0.3.0,4,MM,
+pkg:npm/pkg-dir@7.0.0,4,MM,
+pkg:npm/postcss@8.4.35,4,MM,
+pkg:npm/regexp.prototype.flags@1.5.4,4,MM,
+pkg:npm/tinyspy@2.2.1,4,MM,
+pkg:npm/wrappy@1.0.2,4,MM,
+pkg:npm/camelize@1.0.1,3,MM,
+pkg:npm/console-control-strings@1.1.0,3,MM,
+pkg:npm/d3-dsv@3.0.1,3,MM,
+pkg:npm/esquery@1.7.0,3,MM,
+pkg:maven/net.thauvin.erik.urlencoder/urlencoder-lib@1.6.0,nan,NONE,
+pkg:maven/org.apache.commons/commons-collections4@4.5.0,nan,NONE,
+pkg:maven/org.slf4j/slf4j-simple@2.0.18,nan,NONE,
