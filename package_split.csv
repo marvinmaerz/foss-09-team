@@ -48,7 +48,7 @@ pkg:npm/https-proxy-agent@5.0.1,4,LF,
 pkg:npm/is-typed-array@1.1.12,4,LF,
 pkg:npm/spdx-exceptions@2.3.0,3,LF,
 pkg:maven/org.springframework.boot/spring-boot-data-jpa@4.1.1,20432,MM,
-pkg:maven/org.eclipse.jetty.ee10.websocket/jetty-ee10-websocket-servlet@12.0.32,19366,MM,
+pkg:maven/org.eclipse.jetty.ee10.websocket/jetty-ee10-websocket-servlet@12.0.32,19366,MM,Y
 pkg:npm/react-is@19.2.8,4787,MM,
 pkg:maven/com.google.errorprone/error_prone_annotations@2.41.0,4150,MM,
 pkg:maven/io.opentelemetry/opentelemetry-context@1.66.0,3789,MM,Y
