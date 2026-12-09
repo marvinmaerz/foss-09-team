@@ -1,5 +1,5 @@
 package,base_findings,assignment,curated
-pkg:maven/org.springframework.boot/spring-boot-http-converter@4.1.1,20432,LF,
+pkg:maven/org.springframework.boot/spring-boot-http-converter@4.1.1,20432,LF,Y
 pkg:maven/org.eclipse.jetty/jetty-xml@12.0.32,19366,LF,
 pkg:maven/com.google.j2objc/j2objc-annotations@3.0.0,11230,LF,
 pkg:maven/io.opentelemetry/opentelemetry-sdk-extension-autoconfigure@1.66.0,3789,LF,Y
