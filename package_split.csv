@@ -7,10 +7,10 @@ pkg:npm/jest-message-util@29.7.0,3629,LF,
 pkg:npm/psl@1.15.0,651,LF,Y
 pkg:maven/org.apache.commons/commons-lang3@3.16.0?repository_url=https://plugins.gradle.org/m2,588,LF,
 pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@4.0.5,467,LF,
-pkg:npm/@sentry/core@11.4.0,419,LF,
-pkg:npm/nan@2.23.1,264,LF,
-pkg:maven/org.unbescape/unbescape@1.1.6.RELEASE,155,LF,
-pkg:maven/com.googlecode.javaewah/JavaEWAH@1.2.3,122,LF,
+pkg:npm/@sentry/core@11.4.0,419,LF,Y
+pkg:npm/nan@2.23.1,264,LF,Y
+pkg:maven/org.unbescape/unbescape@1.1.6.RELEASE,155,LF,Y
+pkg:maven/com.googlecode.javaewah/JavaEWAH@1.2.3,122,LF,Y
 pkg:npm/@emotion/styled@11.14.1,115,LF,Y
 pkg:npm/istanbul-lib-report@3.0.1,109,LF,Y
 pkg:npm/@jridgewell/gen-mapping@0.3.13,95,LF,Y
