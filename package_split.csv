@@ -28,8 +28,8 @@ pkg:maven/redis.clients/jedis@5.2.0,13,LF,
 pkg:npm/make-iterator@1.0.1,13,LF,
 pkg:npm/domutils@3.2.2,12,LF,
 pkg:npm/is-plain-object@2.0.4,11,LF,Y
-pkg:npm/is-glob@4.0.3,10,LF,
-pkg:npm/object.map@1.0.1,9,LF,
+pkg:npm/is-glob@4.0.3,10,LF,Y
+pkg:npm/object.map@1.0.1,9,LF,Y
 pkg:npm/deep-eql@4.1.4,7,LF,Y
 pkg:npm/forwarded@0.2.0,7,LF,Y
 pkg:npm/base@0.11.2,6,LF,Y
