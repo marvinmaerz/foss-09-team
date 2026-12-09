@@ -24,9 +24,9 @@ pkg:npm/agent-base@7.1.0,51,LF,Y
 pkg:npm/lodash.restparam@3.6.1,47,LF,
 pkg:npm/@eslint/core@0.16.0,45,LF,
 pkg:maven/javax.annotation/javax.annotation-api@1.3.2,42,LF,
-pkg:maven/redis.clients/jedis@5.2.0,13,LF,
-pkg:npm/make-iterator@1.0.1,13,LF,
-pkg:npm/domutils@3.2.2,12,LF,
+pkg:maven/redis.clients/jedis@5.2.0,13,LF,Y
+pkg:npm/make-iterator@1.0.1,13,LF,Y
+pkg:npm/domutils@3.2.2,12,LF,Y
 pkg:npm/is-plain-object@2.0.4,11,LF,Y
 pkg:npm/is-glob@4.0.3,10,LF,Y
 pkg:npm/object.map@1.0.1,9,LF,Y
