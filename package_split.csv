@@ -11,10 +11,10 @@ pkg:npm/@sentry/core@11.4.0,419,LF,
 pkg:npm/nan@2.23.1,264,LF,
 pkg:maven/org.unbescape/unbescape@1.1.6.RELEASE,155,LF,
 pkg:maven/com.googlecode.javaewah/JavaEWAH@1.2.3,122,LF,
-pkg:npm/@emotion/styled@11.14.1,115,LF,
-pkg:npm/istanbul-lib-report@3.0.1,109,LF,
-pkg:npm/@jridgewell/gen-mapping@0.3.13,95,LF,
-pkg:npm/@typescript-eslint/utils@8.57.0,87,LF,
+pkg:npm/@emotion/styled@11.14.1,115,LF,Y
+pkg:npm/istanbul-lib-report@3.0.1,109,LF,Y
+pkg:npm/@jridgewell/gen-mapping@0.3.13,95,LF,Y
+pkg:npm/@typescript-eslint/utils@8.57.0,87,LF,Y
 pkg:npm/@radix-ui/react-use-is-hydrated@0.1.3,79,LF,Y
 pkg:maven/io.swagger.core.v3/swagger-core-jakarta@2.2.25,70,LF,Y
 pkg:maven/io.swagger.core.v3/swagger-models-jakarta@2.2.25,70,LF,Y
