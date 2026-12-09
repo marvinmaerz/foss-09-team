@@ -43,7 +43,7 @@ pkg:npm/isarray@2.0.5,5,LF,Y
 pkg:npm/mlly@1.6.1,5,LF,Y
 pkg:npm/spdx-license-ids@3.0.13,5,LF,Y
 pkg:npm/supports-color@5.5.0,5,LF,Y
-pkg:npm/estree-walker@2.0.2,4,LF,
+pkg:npm/estree-walker@2.0.2,4,LF,Y
 pkg:npm/https-proxy-agent@5.0.1,4,LF,Y
 pkg:npm/is-typed-array@1.1.12,4,LF,Y
 pkg:npm/spdx-exceptions@2.3.0,3,LF,Y
