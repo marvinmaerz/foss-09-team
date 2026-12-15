@@ -1,4 +1,4 @@
-package,base_findings,assignment,curated
+package,base_findings,assignment,curated,verified
 pkg:maven/org.springframework.boot/spring-boot-http-converter@4.1.1,20432,LF,Y
 pkg:maven/org.eclipse.jetty/jetty-xml@12.0.32,19366,LF,Y
 pkg:maven/com.google.j2objc/j2objc-annotations@3.0.0,11230,LF,Y
